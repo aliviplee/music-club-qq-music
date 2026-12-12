@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "name": "MusicClub QQ音乐 插件源",
+  "description": "QQ音乐 签名插件包发布索引",
+  "updated_at": "2026-12-12T10:05:44Z",
+  "items": [
+    {
+      "provider_id": "qq",
+      "display_name": "QQ音乐",
+      "version": "1.0.0",
+      "publisher_id": "musicclub-validation",
+      "filename": "qq-music-1.0.0.zip",
+      "url": "https://github.com/aliviplee/music-club-qq-music/releases/download/v1.0.0/qq-music-1.0.0.zip",
+      "sha256": "8b947d0ee1bc29e47c0fac0ccfa5a233320c6c3b7622815df03e017e611ecf39"
+    }
+  ]
+}
